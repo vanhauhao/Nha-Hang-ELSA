@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thực Đơn Nhà Hàng ELSA</title>
+	 <style>
+    .priority {
+      text-align: center;   
+      font-style: italic;  
+      font-weight: bold;   
+        }
+		
+  </style>
+</head>
+<body>
+
+  <div class="priority">
+    ƯU TIÊN SỨC KHOẺ CỦA KHÁCH HÀNG
+  </div>
+  <style>
+   body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    line-height: 1.5;
+
+    background-color:rgb(255,228,225); 
+    background-image: url('bg.jpg');    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+        }
+        <h1> {
+            color: darkred;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        <h2> {
+            text-align: center;
+        }
+
+       <p> {
+            font-size: 16px;
+        }
+
+        <bold> {
+            font-weight: bold;
+        }
+
+        <italic>{
+            font-style: italic;
+        }
+
+        
+        <bg-light> {
+            background-color: #ffffff;
+            color: #333;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px;
+        }
+
+        <bg-dark>{
+            background-color: #333;
+            color: #fff;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px;
+        }
+		</style>
+
+       
+     <div>
+    <style>
+        .card {
+            width: 320px;
+            background-color: #fff;
+            border-radius: 12px;
+            padding: 15px;
+            margin: 20px auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            color: brown;
+        }
+    </style>
+
+    <div class="card">
+        <img>
+    </div>
+</div>     
+    </style>
+</head>
+
+<body>
+
+<h1>NHÀ HÀNG ELSA</h1>
+
+<p class="italic bg-light">
+    Chào mừng quý khách đến với Nhà hàng ELSA, nơi lưu giữ hương vị truyền thống của xứ biển Phan Thiết.
+</p>
+
+<hr>
+
+<h2><font color="darkgreen">BẢNG GIÁ (CÁC MÓN CHÍNH)</font></h2>
+
+<table border="1" width="60%" align="center" bgcolor="#ffffff">
+    <tr>
+        <th>STT</th>
+        <th>Tên Món Ăn</th>
+        <th>Đơn vị</th>
+        <th>Giá Tiền (VND)</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Gỏi Cá Mai</td>
+         <td>Phần</td>
+		 <td>180.000</td>
+		 </tr>
+         <tr>
+            <td>2</td>
+            <td>Lẩu Thả Phan Thiết</td>
+            <td>Phần Lớn</td>
+            <td>350.000</td>
+        </tr>
+
+    </table>
+    <hr>
+
+<h2><font color="brown">MÓN ĂN ĐẶC TRƯNG</font></h2>
+
+<div class="card">
+    <h3>Gỏi Cá Mai</h3>
+    <p>Món khai vị trứ danh của vùng biển Phan Thiết.</p>
+    <img src="images/anhtt1.jpg" alt="Gỏi cá mai">
+    <p class="bold">Giá: 180.000 VND</p>
+</div>
+
+<div class="card">
+    <h3>Lẩu Thả Phan Thiết</h3>
+    <p>Món ăn thể hiện sự tinh tế của ẩm thực địa phương.</p>
+    <img src="images/anhtt2.jpg" alt="Lẩu thả Phan Thiết">
+    <p class="bold">Giá: 350.000 VND</p>
+</div>
+
+<div id="important">
+    ⭐ Ưu đãi đặc biệt: Giảm 10% cho khách đặt bàn trước!
+</div>
+
+<hr>
+
+<h2 align="center">ĐẶT BÀN</h2>
+
+<form onsubmit="return datBan()">
+    <input type="text" id="ten" placeholder="Họ và tên">
+    <input type="tel" id="sdt" placeholder="Số điện thoại">
+    <button type="submit">Đặt bàn</button>
+</form>
+
+<p align="center" class="italic">
+    Quý khách có thể gọi điện đặt bàn qua số **1900 6868**
+</p>
+
+<script>
+    function datBan() {
+        var ten = document.getElementById("ten").value;
+        var sdt = document.getElementById("sdt").value;
+
+        if (ten == "Nguyen Van A" || sdt == "0876*****") {
+            alert("địa chỉ giao hàng!");
+            return false;
+        } else {
+            alert("Cảm ơn " + ten + ", bạn đã đặt bàn thành công!");
+            return true;
+        }
+    }
+</script>
+<form class="feedback-form">
+  <h2>LẮNG NGHE MỌI Ý KIẾN CỦA KHÁCH HÀNG</h2>
+
+  <table>
+    <tr>
+      <td>Họ và tên:</td>
+      <td><input type="text" placeholder="Nhập họ tên"></td>
+    </tr>
+
+    <tr>
+      <td>Email:</td>
+      <td><input type="email" placeholder="Nhập email"></td>
+    </tr>
+
+    <tr>
+      <td>Ý kiến đóng góp:</td>
+      <td>
+        <textarea rows="4" placeholder="Nhập ý kiến của bạn"></textarea>
+      </td>
+    </tr>
+
+    <tr>
+      <td colspan="2" style="text-align:center;">
+        <button type="submit">Gửi ý kiến</button>
+      </td>
+    </tr>
+  </table>
+</form>
+</body>
+</html> 
